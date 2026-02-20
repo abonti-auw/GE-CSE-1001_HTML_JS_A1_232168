@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Coin Flip Game</title>
+</head> 
+<body>
+
+<button onclick="play('heads')">Heads</button>
+<button onclick="play('tails')">Tails</button>
+
+<p id="result"></p>
+
+<script>
+  function play(guess) {
+    const result=Math.random()<0.5?'heads':'tails';
+    let message="";
+
+    if (guess===result) {
+      message="You win!";
+    } else {
+      message="You lose!";
+    }
+
+    document.getElementById("result").innerHTML=
+      message+"<br>Result:"+result;
+  }
+</script>
+
+</body>
+</html>

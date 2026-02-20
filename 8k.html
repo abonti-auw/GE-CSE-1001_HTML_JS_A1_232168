@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>localStorage</title>
+</head>
+<body>
+<p id="result"></p>
+<script>
+  let score = JSON.parse(localStorage.getItem('score')) || {
+    wins: 0,
+    losses: 0
+  };
+
+  function playGame(result) {
+    if (result === 'win') {
+      score.wins++;
+    } else if (result === 'loss') {
+      score.losses++;
+    }
+
+    localStorage.setItem('score', JSON.stringify(score));
+
+    document.getElementById("result").innerText =
+      `Wins: ${score.wins}, Losses: ${score.losses}`;
+  }
+  playGame('win');
+</script>
+
+</body>
+</html>

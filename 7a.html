@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Functions: greet</title>
+</head>
+<body>
+<p id="output"></p>
+<script>
+  function greet(name) {
+    if (!name) {
+      message = "Hello!";
+    } else {
+      message = `Hello ${name}!`;
+    }
+    document.getElementById("output").innerHTML += message + "<br>";
+  } 
+  greet("Abonti");
+  greet();  
+</script>
+</body>
+</html>

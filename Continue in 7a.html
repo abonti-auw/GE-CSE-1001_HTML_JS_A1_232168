@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Functions: convertLength()</title>
+</head>
+<body>
+<p id="output"></p>
+<script>
+  function convertLength(value, from, to) {
+    if (from === "km" && to === "miles") {
+      return value * 0.621;
+    }
+
+    if (from === "miles" && to === "km") {
+      return value * 1.6;
+    }
+
+    return "Invalid unit";
+  }
+
+  const result1 = convertLength(50, "km", "miles");
+  const result2 = convertLength(32, "miles", "km");
+
+  document.getElementById("output").innerHTML =
+    "50 km = " + result1 + " miles<br>" +
+    "32 miles = " + result2 + " km";
+</script>
+
+</body>
+</html>
